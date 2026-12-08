@@ -1,5 +1,7 @@
 # ClipVault
 
+> **Guide & Preview:** [amarnl.github.io/guides/clipvault.html](https://amarnl.github.io/guides/clipvault.html) · **Hub:** [amarnl.github.io](https://amarnl.github.io/)
+
 > **Status:** v0.1.0 Working CLI (pure Python 3.12 stdlib, zero external dependencies)
 
 Local-first, encrypted clipboard history & snippet vault — zero cloud, with auto-expiry TTL for sensitive copies (passwords, tokens, commands).
